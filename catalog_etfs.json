@@ -1,0 +1,2343 @@
+{
+  "metadata": {
+    "schema_version": "1.2.0",
+    "catalog_name": "Bitunix Semis & ETFs Relational Catalog",
+    "exchange": "Bitunix",
+    "product_type": "USDT-M Stock & ETF Perpetuals (TradFi)",
+    "updated_at": "2026-12-20",
+    "counts": {
+      "total_bitunix_contracts": 69,
+      "stocks_total": 37,
+      "stocks_semiconductor_pure": 27,
+      "stocks_semiconductor_adjacent": 10,
+      "etfs_total": 32,
+      "etfs_1x": 11,
+      "etfs_leveraged_or_inverse": 21,
+      "underlyings_total": 53,
+      "relations_total": 53,
+      "relations_primary": 32,
+      "relations_secondary_or_constituent": 21
+    },
+    "ticker_collision_warnings": [
+      {
+        "bitunix_ticker": "ONUSDT",
+        "is_equity": false,
+        "note": "Token cripto; NO corresponde a ON Semiconductor (ON)."
+      },
+      {
+        "bitunix_ticker": "STXUSDT",
+        "is_equity": false,
+        "note": "Token cripto Stacks; Seagate Technology (STX) cotiza en Bitunix como STXXUSDT."
+      },
+      {
+        "bitunix_ticker": "FORMUSDT",
+        "is_equity": false,
+        "note": "Token cripto; NO corresponde a FormFactor (FORM)."
+      },
+      {
+        "bitunix_ticker": "DIAUSDT",
+        "is_equity": false,
+        "note": "Token cripto DIA; NO corresponde al ETF SPDR Dow Jones Industrial Average (DIA)."
+      },
+      {
+        "bitunix_ticker": "CHIP/USDT",
+        "is_equity": false,
+        "note": "Par spot cripto (USD.AI); NO es un índice ni ETF de semiconductores."
+      }
+    ],
+    "internal_aliases_map": {
+      "CSOPHLS2LUSDT": "CSOPSKHYNIX2LUSDT",
+      "CSOPSX2LUSDT": "CSOPSAMSUNG2LUSDT"
+    },
+    "notes": [
+      "Los contratos perpetuos de acciones y ETFs son derivados liquidados en USDT sin derechos de dividendo ni voto.",
+      "Los pesos `approx_weight_pct` en relaciones `basket_top_constituent` reflejan capturas públicas de participaciones de diciembre de 2026 (DRAM y ARTY) y varían diariamente.",
+      "Las relaciones `KORUUSDT`, `TMFUSDT`, `TBTUSDT` y `UVXYUSDT` se incluyen como ETFs apalancados adicionales solicitados fuera del bloque inicial de 65 contratos."
+    ]
+  },
+  "stocks": [
+    {
+      "ticker_bitunix": "NVDAUSDT",
+      "symbol": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sub_segment": "Diseño fabless (GPUs, aceleradores de IA y centros de datos)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NVDA",
+      "linked_etfs": [
+        "NVDLUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "ARTYUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "AMDUSDT",
+      "symbol": "AMD",
+      "company": "Advanced Micro Devices (AMD)",
+      "sub_segment": "Diseño fabless (CPUs, GPUs y aceleradores de IA)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AMD",
+      "linked_etfs": [
+        "AMDLUSDT",
+        "DAMDUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "ARTYUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "AVGOUSDT",
+      "symbol": "AVGO",
+      "company": "Broadcom Inc.",
+      "sub_segment": "Diseño fabless (ASICs de IA, redes y conectividad)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AVGO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": [
+        "ARTYUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "QCOMUSDT",
+      "symbol": "QCOM",
+      "company": "Qualcomm Inc.",
+      "sub_segment": "Diseño fabless (SoCs móviles, módems y automoción)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "QCOM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MRVLUSDT",
+      "symbol": "MRVL",
+      "company": "Marvell Technology, Inc.",
+      "sub_segment": "Diseño fabless (ASICs de datos, redes e interconexión)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MRVL",
+      "linked_etfs": [
+        "MVLLUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "ARTYUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "ALABUSDT",
+      "symbol": "ALAB",
+      "company": "Astera Labs, Inc.",
+      "sub_segment": "Diseño fabless (conectividad para servidores de IA: PCIe, CXL)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ALAB",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CRDOUSDT",
+      "symbol": "CRDO",
+      "company": "Credo Technology Group",
+      "sub_segment": "Diseño fabless (conectividad de alta velocidad / SerDes)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CRDO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MEDIATEKUSDT",
+      "symbol": "2454",
+      "company": "MediaTek Inc.",
+      "sub_segment": "Diseño fabless (SoCs móviles, IoT y conectividad)",
+      "category": "semiconductor_pure",
+      "market": "TW",
+      "exchange_label": "TWSE",
+      "bitunix_section": "TW-Stocks",
+      "underlying_id": "2454.TW",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ARMUSDT",
+      "symbol": "ARM",
+      "company": "Arm Holdings plc",
+      "sub_segment": "Propiedad intelectual (IP) / arquitectura de procesadores",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ARM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "INTCUSDT",
+      "symbol": "INTC",
+      "company": "Intel Corporation",
+      "sub_segment": "IDM / Fundición (CPUs x86 y fabricación integrada)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "INTC",
+      "linked_etfs": [
+        "INTWUSDT"
+      ],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TXNUSDT",
+      "symbol": "TXN",
+      "company": "Texas Instruments Inc.",
+      "sub_segment": "IDM / Chips analógicos y procesadores embebidos",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TXN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TSMUSDT",
+      "symbol": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing Co. (ADR)",
+      "sub_segment": "Fundición pura (Foundry)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TSM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MUUSDT",
+      "symbol": "MU",
+      "company": "Micron Technology, Inc.",
+      "sub_segment": "Memoria (DRAM, HBM y NAND flash)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MU",
+      "linked_etfs": [
+        "MUUUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "ARTYUSDT",
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "SKHYNIXUSDT",
+      "symbol": "000660",
+      "company": "SK Hynix Inc.",
+      "sub_segment": "Memoria (DRAM, HBM y NAND flash) — Corea del Sur",
+      "category": "semiconductor_pure",
+      "market": "KR",
+      "exchange_label": "KRX",
+      "bitunix_section": "KR-Stocks",
+      "underlying_id": "000660.KS",
+      "linked_etfs": [
+        "CSOPSKHYNIX2LUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "SKHYUSDT",
+      "symbol": "SKHY",
+      "company": "SK Hynix Inc. (ADR)",
+      "sub_segment": "Memoria (DRAM, HBM y NAND flash) — ADR en NASDAQ",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "000660.KS",
+      "linked_etfs": [
+        "CSOPSKHYNIX2LUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "SAMSUNGUSDT",
+      "symbol": "005930",
+      "company": "Samsung Electronics Co., Ltd.",
+      "sub_segment": "IDM / Memoria (DRAM, NAND, HBM) y fundición",
+      "category": "semiconductor_pure",
+      "market": "KR",
+      "exchange_label": "KRX",
+      "bitunix_section": "KR-Stocks",
+      "underlying_id": "005930.KS",
+      "linked_etfs": [
+        "CSOPSAMSUNG2LUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "CXMTUSDT",
+      "symbol": "688825",
+      "company": "CXMT Corporation (ChangXin Memory Technologies)",
+      "sub_segment": "Memoria (DRAM) — China",
+      "category": "semiconductor_pure",
+      "market": "CN",
+      "exchange_label": "SSE STAR Market",
+      "bitunix_section": "CN-Stocks",
+      "underlying_id": "688825.SH",
+      "linked_etfs": [],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "GIGADEVUSDT",
+      "symbol": "603986",
+      "company": "GigaDevice Semiconductor Inc.",
+      "sub_segment": "Memoria flash NOR, microcontroladores (MCU) y sensores",
+      "category": "semiconductor_pure",
+      "market": "CN",
+      "exchange_label": "SSE",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "603986.SH",
+      "linked_etfs": [],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "SNDKUSDT",
+      "symbol": "SNDK",
+      "company": "SanDisk Corporation",
+      "sub_segment": "Memoria flash NAND y almacenamiento",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SNDK",
+      "linked_etfs": [
+        "SNXXUSDT"
+      ],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "ASMLUSDT",
+      "symbol": "ASML",
+      "company": "ASML Holding N.V.",
+      "sub_segment": "Equipos de fabricación (litografía EUV/DUV)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ASML",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AMATUSDT",
+      "symbol": "AMAT",
+      "company": "Applied Materials, Inc.",
+      "sub_segment": "Equipos de fabricación de obleas (deposición, grabado, CMP)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AMAT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "LRCXUSDT",
+      "symbol": "LRCX",
+      "company": "Lam Research Corporation",
+      "sub_segment": "Equipos de fabricación de obleas (grabado y deposición)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "LRCX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "KLACUSDT",
+      "symbol": "KLAC",
+      "company": "KLA Corporation",
+      "sub_segment": "Equipos de fabricación (metrología e inspección)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "KLAC",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TERUSDT",
+      "symbol": "TER",
+      "company": "Teradyne, Inc.",
+      "sub_segment": "Equipos de prueba de semiconductores (ATE)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TER",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "HANMIUSDT",
+      "symbol": "042700",
+      "company": "HANMI Semiconductor Co., Ltd.",
+      "sub_segment": "Equipos de empaquetado avanzado (TC bonders para HBM)",
+      "category": "semiconductor_pure",
+      "market": "KR",
+      "exchange_label": "KRX",
+      "bitunix_section": "KR-Stocks",
+      "underlying_id": "042700.KS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ASEUSDT",
+      "symbol": "3711",
+      "company": "ASE Technology Holding Co., Ltd.",
+      "sub_segment": "Ensamblaje y prueba subcontratados (OSAT)",
+      "category": "semiconductor_pure",
+      "market": "TW",
+      "exchange_label": "TWSE",
+      "bitunix_section": "TW-Stocks",
+      "underlying_id": "3711.TW",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AXTIUSDT",
+      "symbol": "AXTI",
+      "company": "AXT, Inc.",
+      "sub_segment": "Materiales / sustratos de semiconductores compuestos (InP, GaAs, Ge)",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AXTI",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "COHRUSDT",
+      "symbol": "COHR",
+      "company": "Coherent Corp.",
+      "sub_segment": "Fotónica, láseres, transceptores ópticos y materiales (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "COHR",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AAOIUSDT",
+      "symbol": "AAOI",
+      "company": "Applied Optoelectronics, Inc.",
+      "sub_segment": "Optoelectrónica y transceptores ópticos para centros de datos (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AAOI",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "LITEUSDT",
+      "symbol": "LITE",
+      "company": "Lumentum Holdings Inc.",
+      "sub_segment": "Fotónica, láseres y componentes ópticos (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "LITE",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CIENUSDT",
+      "symbol": "CIEN",
+      "company": "Ciena Corporation",
+      "sub_segment": "Redes ópticas y equipos de telecomunicaciones (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CIEN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ZHONGJIUSDT",
+      "symbol": "300308",
+      "company": "Zhongji InnoLight Co., Ltd.",
+      "sub_segment": "Transceptores ópticos de alta velocidad para IA (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "CN",
+      "exchange_label": "SZSE",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "300308.SZ",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "WDCUSDT",
+      "symbol": "WDC",
+      "company": "Western Digital Corporation",
+      "sub_segment": "Hardware de almacenamiento de datos / HDD (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "WDC",
+      "linked_etfs": [],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "STXXUSDT",
+      "symbol": "STX",
+      "company": "Seagate Technology Holdings plc",
+      "sub_segment": "Hardware de almacenamiento de datos / HDD y SSD (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "STX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "SAMSUNGEMUSDT",
+      "symbol": "009150",
+      "company": "Samsung Electro-Mechanics Co., Ltd.",
+      "sub_segment": "Componentes pasivos (MLCC) y sustratos FC-BGA (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "KR",
+      "exchange_label": "KRX",
+      "bitunix_section": "KR-Stocks",
+      "underlying_id": "009150.KS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "FOXCONNUSDT",
+      "symbol": "2317",
+      "company": "Hon Hai Precision Industry Co., Ltd. (Foxconn)",
+      "sub_segment": "Manufactura electrónica (EMS) y servidores de IA (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "TW",
+      "exchange_label": "TWSE",
+      "bitunix_section": "TW-Stocks",
+      "underlying_id": "2317.TW",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SMCIUSDT",
+      "symbol": "SMCI",
+      "company": "Super Micro Computer, Inc.",
+      "sub_segment": "Servidores e infraestructura de centros de datos para IA (adyacente)",
+      "category": "semiconductor_adjacent",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SMCI",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    }
+  ],
+  "etfs": [
+    {
+      "ticker_bitunix": "SOXXUSDT",
+      "symbol": "SOXX",
+      "name": "iShares Semiconductor ETF",
+      "issuer": "BlackRock (iShares)",
+      "sub_segment": "ETF sectorial de semiconductores (1x)",
+      "category": "sector_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Sigue el NYSE Semiconductor Index (ICESEMIT); sirve de proxy 1x para SOXLUSDT y SOXSUSDT."
+    },
+    {
+      "ticker_bitunix": "SMHUSDT",
+      "symbol": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "issuer": "VanEck",
+      "sub_segment": "ETF sectorial de semiconductores (1x)",
+      "category": "sector_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "MVIS_SMH",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Exposición concentrada en 25 líderes de semiconductores cotizados en EE. UU."
+    },
+    {
+      "ticker_bitunix": "DRAMUSDT",
+      "symbol": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "issuer": "Roundhill Investments",
+      "sub_segment": "ETF sectorial global de memoria HBM/DRAM/NAND (1x)",
+      "category": "sector_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "Cboe BZX",
+      "internal_alias_bitunix": null,
+      "underlying_id": "GLOBAL_MEMORY_BASKET",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Gestión activa enfocada en memoria/almacenamiento global; expense ratio 0.65%."
+    },
+    {
+      "ticker_bitunix": "SPYUSDT",
+      "symbol": "SPY",
+      "name": "SPDR S&P 500 ETF Trust",
+      "issuer": "State Street Global Advisors (SPDR)",
+      "sub_segment": "ETF de índice amplio EE. UU. — S&P 500 (1x)",
+      "category": "index_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "SPX",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": null
+    },
+    {
+      "ticker_bitunix": "QQQUSDT",
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "issuer": "Invesco",
+      "sub_segment": "ETF de índice tecnológico EE. UU. — Nasdaq-100 (1x)",
+      "category": "index_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Sirve de proxy 1x para TQQQUSDT y SQQQUSDT."
+    },
+    {
+      "ticker_bitunix": "IWMUSDT",
+      "symbol": "IWM",
+      "name": "iShares Russell 2000 ETF",
+      "issuer": "BlackRock (iShares)",
+      "sub_segment": "ETF de índice small-cap EE. UU. — Russell 2000 (1x)",
+      "category": "index_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "RUT",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Sirve de proxy 1x para TZAUSDT."
+    },
+    {
+      "ticker_bitunix": "XLEUSDT",
+      "symbol": "XLE",
+      "name": "Energy Select Sector SPDR Fund",
+      "issuer": "State Street Global Advisors (SPDR)",
+      "sub_segment": "ETF sectorial EE. UU. — Energía (1x)",
+      "category": "sector_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "IXE",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": null
+    },
+    {
+      "ticker_bitunix": "XBIUSDT",
+      "symbol": "XBI",
+      "name": "SPDR S&P Biotech ETF",
+      "issuer": "State Street Global Advisors (SPDR)",
+      "sub_segment": "ETF sectorial EE. UU. — Biotecnología (1x)",
+      "category": "sector_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "SPSIBI",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": null
+    },
+    {
+      "ticker_bitunix": "ARTYUSDT",
+      "symbol": "ARTY",
+      "name": "iShares Future AI & Tech ETF",
+      "issuer": "BlackRock (iShares)",
+      "sub_segment": "ETF temático EE. UU. — IA y tecnología (1x)",
+      "category": "thematic_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "MS_AI_SELECT",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Sigue el Morningstar Global Artificial Intelligence Select Index (anteriormente ticker IRBO hasta agosto 2024)."
+    },
+    {
+      "ticker_bitunix": "SHLDUSDT",
+      "symbol": "SHLD",
+      "name": "Global X Defense Tech ETF",
+      "issuer": "Global X",
+      "sub_segment": "ETF temático EE. UU. — Tecnología de defensa (1x)",
+      "category": "thematic_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "GXSHLDN",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Sigue el Global X Defense Tech Index (GXSHLDN)."
+    },
+    {
+      "ticker_bitunix": "GDXUSDT",
+      "symbol": "GDX",
+      "name": "VanEck Gold Miners ETF",
+      "issuer": "VanEck",
+      "sub_segment": "ETF sectorial cotizado en EE. UU. — Mineras de oro globales (1x)",
+      "category": "sector_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "MVGDXTR",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Desde el 22 de septiembre de 2025 sigue el MarketVector Global Gold Miners Index (MVGDXTR), reemplazando al NYSE Arca Gold Miners Index."
+    },
+    {
+      "ticker_bitunix": "SOXLUSDT",
+      "symbol": "SOXL",
+      "name": "Direxion Daily Semiconductor Bull 3X ETF",
+      "issuer": "Direxion",
+      "sub_segment": "ETF apalancado 3x alcista del sector semiconductores",
+      "category": "sector_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": "SOXXUSDT",
+      "flexible_leverage": false,
+      "notes": "Objetivo diario +300% sobre el NYSE Semiconductor Index (proxy Bitunix: SOXXUSDT)."
+    },
+    {
+      "ticker_bitunix": "SOXSUSDT",
+      "symbol": "SOXS",
+      "name": "Direxion Daily Semiconductor Bear 3X ETF",
+      "issuer": "Direxion",
+      "sub_segment": "ETF apalancado 3x bajista del sector semiconductores",
+      "category": "sector_leveraged",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": "SOXXUSDT",
+      "flexible_leverage": false,
+      "notes": "Objetivo diario -300% sobre el NYSE Semiconductor Index (proxy Bitunix: SOXXUSDT)."
+    },
+    {
+      "ticker_bitunix": "MVLLUSDT",
+      "symbol": "MVLL",
+      "name": "GraniteShares 2x Long MRVL Daily ETF",
+      "issuer": "GraniteShares",
+      "sub_segment": "ETF apalancado 2x alcista sobre Marvell Technology (MRVL)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "MRVL",
+      "underlying_bitunix_ticker": "MRVLUSDT",
+      "flexible_leverage": false,
+      "notes": null
+    },
+    {
+      "ticker_bitunix": "SNXXUSDT",
+      "symbol": "SNXX",
+      "name": "Tradr 2X Long SNDK Daily ETF",
+      "issuer": "Tradr (AXS Investments / IMST II)",
+      "sub_segment": "ETF apalancado 2x alcista sobre SanDisk (SNDK)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "Cboe BZX",
+      "internal_alias_bitunix": null,
+      "underlying_id": "SNDK",
+      "underlying_bitunix_ticker": "SNDKUSDT",
+      "flexible_leverage": false,
+      "notes": "Reverse split 1-por-8 registrado en diciembre de 2026 (coincidente con forward split 8-por-1 de SNDK)."
+    },
+    {
+      "ticker_bitunix": "MUUUSDT",
+      "symbol": "MUU",
+      "name": "Direxion Daily MU Bull 2X ETF",
+      "issuer": "Direxion",
+      "sub_segment": "ETF apalancado 2x alcista sobre Micron Technology (MU)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "MU",
+      "underlying_bitunix_ticker": "MUUSDT",
+      "flexible_leverage": false,
+      "notes": "Anteriormente listado en NYSE Arca; split 20-por-1 efectuado en julio de 2026."
+    },
+    {
+      "ticker_bitunix": "CSOPSKHYNIX2LUSDT",
+      "symbol": "07709",
+      "name": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+      "issuer": "CSOP Asset Management",
+      "sub_segment": "ETF apalancado hasta 2x alcista sobre SK Hynix",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "HK",
+      "exchange_label": "SEHK",
+      "internal_alias_bitunix": "CSOPHLS2LUSDT",
+      "underlying_id": "000660.KS",
+      "underlying_bitunix_ticker": "SKHYNIXUSDT",
+      "flexible_leverage": true,
+      "notes": "Estructura de apalancamiento flexible (máximo diario 2x; puede reducirse bajo restricciones de capacidad o mercado)."
+    },
+    {
+      "ticker_bitunix": "CSOPSAMSUNG2LUSDT",
+      "symbol": "07747",
+      "name": "CSOP Samsung Electronics Daily (2x) Leveraged Product",
+      "issuer": "CSOP Asset Management",
+      "sub_segment": "ETF apalancado 2x alcista sobre Samsung Electronics",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "HK",
+      "exchange_label": "SEHK",
+      "internal_alias_bitunix": "CSOPSX2LUSDT",
+      "underlying_id": "005930.KS",
+      "underlying_bitunix_ticker": "SAMSUNGUSDT",
+      "flexible_leverage": false,
+      "notes": "Listado principal en Hong Kong (SEHK: 07747, HKD)."
+    },
+    {
+      "ticker_bitunix": "TQQQUSDT",
+      "symbol": "TQQQ",
+      "name": "ProShares UltraPro QQQ",
+      "issuer": "ProShares",
+      "sub_segment": "ETF apalancado 3x alcista sobre Nasdaq-100",
+      "category": "index_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": "QQQUSDT",
+      "flexible_leverage": false,
+      "notes": "Objetivo diario +300% sobre Nasdaq-100 (proxy Bitunix: QQQUSDT)."
+    },
+    {
+      "ticker_bitunix": "SQQQUSDT",
+      "symbol": "SQQQ",
+      "name": "ProShares UltraPro Short QQQ",
+      "issuer": "ProShares",
+      "sub_segment": "ETF apalancado 3x bajista sobre Nasdaq-100",
+      "category": "index_leveraged",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": "QQQUSDT",
+      "flexible_leverage": false,
+      "notes": "Objetivo diario -300% sobre Nasdaq-100 (proxy Bitunix: QQQUSDT)."
+    },
+    {
+      "ticker_bitunix": "TZAUSDT",
+      "symbol": "TZA",
+      "name": "Direxion Daily Small Cap Bear 3X ETF",
+      "issuer": "Direxion",
+      "sub_segment": "ETF apalancado 3x bajista sobre Russell 2000",
+      "category": "index_leveraged",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "RUT",
+      "underlying_bitunix_ticker": "IWMUSDT",
+      "flexible_leverage": false,
+      "notes": "Objetivo diario -300% sobre Russell 2000 (proxy Bitunix: IWMUSDT)."
+    },
+    {
+      "ticker_bitunix": "NVDLUSDT",
+      "symbol": "NVDL",
+      "name": "GraniteShares 2x Long NVDA Daily ETF",
+      "issuer": "GraniteShares",
+      "sub_segment": "ETF apalancado 2x alcista sobre NVIDIA (NVDA)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "NVDA",
+      "underlying_bitunix_ticker": "NVDAUSDT",
+      "flexible_leverage": false,
+      "notes": null
+    },
+    {
+      "ticker_bitunix": "AMDLUSDT",
+      "symbol": "AMDL",
+      "name": "GraniteShares 2x Long AMD Daily ETF",
+      "issuer": "GraniteShares",
+      "sub_segment": "ETF apalancado 2x alcista sobre AMD (AMD)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "AMD",
+      "underlying_bitunix_ticker": "AMDUSDT",
+      "flexible_leverage": false,
+      "notes": null
+    },
+    {
+      "ticker_bitunix": "DAMDUSDT",
+      "symbol": "DAMD",
+      "name": "Defiance Daily Target 2X Short AMD ETF",
+      "issuer": "Defiance ETFs (Tidal Trust II)",
+      "sub_segment": "ETF apalancado 2x bajista sobre AMD (AMD)",
+      "category": "single_stock_leveraged",
+      "leverage": -2.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "AMD",
+      "underlying_bitunix_ticker": "AMDUSDT",
+      "flexible_leverage": false,
+      "notes": "Reverse split 1-por-10 registrado en diciembre de 2026."
+    },
+    {
+      "ticker_bitunix": "INTWUSDT",
+      "symbol": "INTW",
+      "name": "GraniteShares 2x Long INTC Daily ETF",
+      "issuer": "GraniteShares",
+      "sub_segment": "ETF apalancado 2x alcista sobre Intel (INTC)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "INTC",
+      "underlying_bitunix_ticker": "INTCUSDT",
+      "flexible_leverage": false,
+      "notes": null
+    },
+    {
+      "ticker_bitunix": "TSLLUSDT",
+      "symbol": "TSLL",
+      "name": "Direxion Daily TSLA Bull 2X ETF",
+      "issuer": "Direxion",
+      "sub_segment": "ETF apalancado 2x alcista sobre Tesla (TSLA)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "internal_alias_bitunix": null,
+      "underlying_id": "TSLA",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Subyacente TSLA no está incluido en este subconjunto de 69 contratos."
+    },
+    {
+      "ticker_bitunix": "MSTUUSDT",
+      "symbol": "MSTU",
+      "name": "T-REX 2X Long MSTR Daily Target ETF",
+      "issuer": "REX Shares / Tuttle Capital Management",
+      "sub_segment": "ETF apalancado 2x alcista sobre MicroStrategy / Strategy (MSTR)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "Cboe BZX",
+      "internal_alias_bitunix": null,
+      "underlying_id": "MSTR",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Subyacente MSTR no está incluido en este subconjunto de 69 contratos."
+    },
+    {
+      "ticker_bitunix": "ANUUUSDT",
+      "symbol": "ANUU",
+      "name": "Leverage Shares 2x Long Anthropic Daily ETF",
+      "issuer": "Leverage Shares (by Themes)",
+      "sub_segment": "ETF apalancado 2x alcista sobre Anthropic (ANT)",
+      "category": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "Cboe BZX",
+      "internal_alias_bitunix": null,
+      "underlying_id": "ANT",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Emisor y múltiplo confirmados: Leverage Shares by Themes, +2x diario sobre ANT, TER 0.75%, lanzamiento noviembre 2026. Subyacente ANT no está incluido en este subconjunto de 69 contratos."
+    },
+    {
+      "ticker_bitunix": "KORUUSDT",
+      "symbol": "KORU",
+      "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
+      "issuer": "Direxion",
+      "sub_segment": "ETF apalancado 3x alcista — Corea del Sur (MSCI Korea 25/50)",
+      "category": "country_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "MSCI_KR_25_50",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Objetivo diario +300% sobre el MSCI Korea 25/50 Index (proxy de referencia fuera de este catálogo: EWY)."
+    },
+    {
+      "ticker_bitunix": "TMFUSDT",
+      "symbol": "TMF",
+      "name": "Direxion Daily 20+ Year Treasury Bull 3X ETF",
+      "issuer": "Direxion",
+      "sub_segment": "ETF apalancado 3x alcista — Bonos del Tesoro EE. UU. 20+ años",
+      "category": "fixed_income_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "IDCOT20",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Objetivo diario +300% sobre el ICE U.S. Treasury 20+ Year Bond Index (proxy fuera de este catálogo: TLT)."
+    },
+    {
+      "ticker_bitunix": "TBTUSDT",
+      "symbol": "TBT",
+      "name": "ProShares UltraShort 20+ Year Treasury",
+      "issuer": "ProShares",
+      "sub_segment": "ETF apalancado 2x bajista — Bonos del Tesoro EE. UU. 20+ años",
+      "category": "fixed_income_leveraged",
+      "leverage": -2.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "NYSE Arca",
+      "internal_alias_bitunix": null,
+      "underlying_id": "IDCOT20",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Objetivo diario -200% sobre el ICE U.S. Treasury 20+ Year Bond Index (proxy fuera de este catálogo: TLT)."
+    },
+    {
+      "ticker_bitunix": "UVXYUSDT",
+      "symbol": "UVXY",
+      "name": "ProShares Ultra VIX Short-Term Futures ETF",
+      "issuer": "ProShares",
+      "sub_segment": "ETF apalancado 1.5x alcista — Futuros VIX de corto plazo",
+      "category": "volatility_leveraged",
+      "leverage": 1.5,
+      "direction": "LONG",
+      "daily_reset": true,
+      "market": "US",
+      "exchange_label": "Cboe BZX",
+      "internal_alias_bitunix": null,
+      "underlying_id": "SPVIXSTR",
+      "underlying_bitunix_ticker": null,
+      "flexible_leverage": false,
+      "notes": "Estructura de fondo de materias primas (commodity pool); objetivo diario +1.5x (150%) sobre el S&P 500 VIX Short-Term Futures Index."
+    }
+  ],
+  "underlyings": {
+    "NVDA": {
+      "underlying_id": "NVDA",
+      "name": "NVIDIA Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NVDAUSDT"
+      ],
+      "linked_etfs": [
+        "NVDLUSDT"
+      ]
+    },
+    "AMD": {
+      "underlying_id": "AMD",
+      "name": "Advanced Micro Devices (AMD)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AMDUSDT"
+      ],
+      "linked_etfs": [
+        "AMDLUSDT",
+        "DAMDUSDT"
+      ]
+    },
+    "AVGO": {
+      "underlying_id": "AVGO",
+      "name": "Broadcom Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AVGOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "QCOM": {
+      "underlying_id": "QCOM",
+      "name": "Qualcomm Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "QCOMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MRVL": {
+      "underlying_id": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MRVLUSDT"
+      ],
+      "linked_etfs": [
+        "MVLLUSDT"
+      ]
+    },
+    "ALAB": {
+      "underlying_id": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ALABUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CRDO": {
+      "underlying_id": "CRDO",
+      "name": "Credo Technology Group",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CRDOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "2454.TW": {
+      "underlying_id": "2454.TW",
+      "name": "MediaTek Inc.",
+      "type": "equity",
+      "market": "TW",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MEDIATEKUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ARM": {
+      "underlying_id": "ARM",
+      "name": "Arm Holdings plc",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ARMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "INTC": {
+      "underlying_id": "INTC",
+      "name": "Intel Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "INTCUSDT"
+      ],
+      "linked_etfs": [
+        "INTWUSDT"
+      ]
+    },
+    "TXN": {
+      "underlying_id": "TXN",
+      "name": "Texas Instruments Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TXNUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "TSM": {
+      "underlying_id": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TSMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MU": {
+      "underlying_id": "MU",
+      "name": "Micron Technology, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MUUSDT"
+      ],
+      "linked_etfs": [
+        "MUUUSDT"
+      ]
+    },
+    "000660.KS": {
+      "underlying_id": "000660.KS",
+      "name": "SK Hynix Inc.",
+      "type": "equity",
+      "market": "KR",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SKHYNIXUSDT",
+        "SKHYUSDT"
+      ],
+      "linked_etfs": [
+        "CSOPSKHYNIX2LUSDT"
+      ]
+    },
+    "005930.KS": {
+      "underlying_id": "005930.KS",
+      "name": "Samsung Electronics Co., Ltd.",
+      "type": "equity",
+      "market": "KR",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SAMSUNGUSDT"
+      ],
+      "linked_etfs": [
+        "CSOPSAMSUNG2LUSDT"
+      ]
+    },
+    "688825.SH": {
+      "underlying_id": "688825.SH",
+      "name": "CXMT Corporation (ChangXin Memory Technologies)",
+      "type": "equity",
+      "market": "CN",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CXMTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "603986.SH": {
+      "underlying_id": "603986.SH",
+      "name": "GigaDevice Semiconductor Inc.",
+      "type": "equity",
+      "market": "CN",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GIGADEVUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SNDK": {
+      "underlying_id": "SNDK",
+      "name": "SanDisk Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SNDKUSDT"
+      ],
+      "linked_etfs": [
+        "SNXXUSDT"
+      ]
+    },
+    "ASML": {
+      "underlying_id": "ASML",
+      "name": "ASML Holding N.V.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ASMLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AMAT": {
+      "underlying_id": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AMATUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "LRCX": {
+      "underlying_id": "LRCX",
+      "name": "Lam Research Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "LRCXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "KLAC": {
+      "underlying_id": "KLAC",
+      "name": "KLA Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "KLACUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "TER": {
+      "underlying_id": "TER",
+      "name": "Teradyne, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TERUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "042700.KS": {
+      "underlying_id": "042700.KS",
+      "name": "HANMI Semiconductor Co., Ltd.",
+      "type": "equity",
+      "market": "KR",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "HANMIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "3711.TW": {
+      "underlying_id": "3711.TW",
+      "name": "ASE Technology Holding Co., Ltd.",
+      "type": "equity",
+      "market": "TW",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ASEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AXTI": {
+      "underlying_id": "AXTI",
+      "name": "AXT, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AXTIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "COHR": {
+      "underlying_id": "COHR",
+      "name": "Coherent Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "COHRUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AAOI": {
+      "underlying_id": "AAOI",
+      "name": "Applied Optoelectronics, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AAOIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "LITE": {
+      "underlying_id": "LITE",
+      "name": "Lumentum Holdings Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "LITEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CIEN": {
+      "underlying_id": "CIEN",
+      "name": "Ciena Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CIENUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "300308.SZ": {
+      "underlying_id": "300308.SZ",
+      "name": "Zhongji InnoLight Co., Ltd.",
+      "type": "equity",
+      "market": "CN",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ZHONGJIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "WDC": {
+      "underlying_id": "WDC",
+      "name": "Western Digital Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "WDCUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "STX": {
+      "underlying_id": "STX",
+      "name": "Seagate Technology Holdings plc",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "STXXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "009150.KS": {
+      "underlying_id": "009150.KS",
+      "name": "Samsung Electro-Mechanics Co., Ltd.",
+      "type": "equity",
+      "market": "KR",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SAMSUNGEMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "2317.TW": {
+      "underlying_id": "2317.TW",
+      "name": "Hon Hai Precision Industry Co., Ltd. (Foxconn)",
+      "type": "equity",
+      "market": "TW",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "FOXCONNUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SMCI": {
+      "underlying_id": "SMCI",
+      "name": "Super Micro Computer, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SMCIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "TSLA": {
+      "underlying_id": "TSLA",
+      "name": "Tesla, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": false,
+      "bitunix_tickers": [],
+      "linked_etfs": [
+        "TSLLUSDT"
+      ]
+    },
+    "MSTR": {
+      "underlying_id": "MSTR",
+      "name": "MicroStrategy / Strategy Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": false,
+      "bitunix_tickers": [],
+      "linked_etfs": [
+        "MSTUUSDT"
+      ]
+    },
+    "ANT": {
+      "underlying_id": "ANT",
+      "name": "Anthropic, PBC",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": false,
+      "bitunix_tickers": [],
+      "linked_etfs": [
+        "ANUUUSDT"
+      ]
+    },
+    "ICESEMIT": {
+      "underlying_id": "ICESEMIT",
+      "name": "NYSE Semiconductor Index",
+      "type": "sector_index",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SOXXUSDT"
+      ],
+      "linked_etfs": [
+        "SOXXUSDT",
+        "SOXLUSDT",
+        "SOXSUSDT"
+      ]
+    },
+    "MVIS_SMH": {
+      "underlying_id": "MVIS_SMH",
+      "name": "MVIS US Listed Semiconductor 25 Index",
+      "type": "sector_index",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SMHUSDT"
+      ],
+      "linked_etfs": [
+        "SMHUSDT"
+      ]
+    },
+    "GLOBAL_MEMORY_BASKET": {
+      "underlying_id": "GLOBAL_MEMORY_BASKET",
+      "name": "Global Memory & Storage Basket (DRAM active)",
+      "type": "sector_basket",
+      "market": "GLOBAL",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "DRAMUSDT"
+      ],
+      "linked_etfs": [
+        "DRAMUSDT"
+      ]
+    },
+    "SPX": {
+      "underlying_id": "SPX",
+      "name": "S&P 500 Index",
+      "type": "equity_index",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SPYUSDT"
+      ],
+      "linked_etfs": [
+        "SPYUSDT"
+      ]
+    },
+    "NDX": {
+      "underlying_id": "NDX",
+      "name": "Nasdaq-100 Index",
+      "type": "equity_index",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "QQQUSDT"
+      ],
+      "linked_etfs": [
+        "QQQUSDT",
+        "TQQQUSDT",
+        "SQQQUSDT"
+      ]
+    },
+    "RUT": {
+      "underlying_id": "RUT",
+      "name": "Russell 2000 Index",
+      "type": "equity_index",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "IWMUSDT"
+      ],
+      "linked_etfs": [
+        "IWMUSDT",
+        "TZAUSDT"
+      ]
+    },
+    "IXE": {
+      "underlying_id": "IXE",
+      "name": "Energy Select Sector Index",
+      "type": "sector_index",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "XLEUSDT"
+      ],
+      "linked_etfs": [
+        "XLEUSDT"
+      ]
+    },
+    "SPSIBI": {
+      "underlying_id": "SPSIBI",
+      "name": "S&P Biotechnology Select Industry Index",
+      "type": "sector_index",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "XBIUSDT"
+      ],
+      "linked_etfs": [
+        "XBIUSDT"
+      ]
+    },
+    "MS_AI_SELECT": {
+      "underlying_id": "MS_AI_SELECT",
+      "name": "Morningstar Global Artificial Intelligence Select Index",
+      "type": "thematic_index",
+      "market": "GLOBAL",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ARTYUSDT"
+      ],
+      "linked_etfs": [
+        "ARTYUSDT"
+      ]
+    },
+    "GXSHLDN": {
+      "underlying_id": "GXSHLDN",
+      "name": "Global X Defense Tech Index",
+      "type": "thematic_index",
+      "market": "GLOBAL",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SHLDUSDT"
+      ],
+      "linked_etfs": [
+        "SHLDUSDT"
+      ]
+    },
+    "MVGDXTR": {
+      "underlying_id": "MVGDXTR",
+      "name": "MarketVector Global Gold Miners Index",
+      "type": "sector_index",
+      "market": "GLOBAL",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GDXUSDT"
+      ],
+      "linked_etfs": [
+        "GDXUSDT"
+      ]
+    },
+    "MSCI_KR_25_50": {
+      "underlying_id": "MSCI_KR_25_50",
+      "name": "MSCI Korea 25/50 Index",
+      "type": "country_index",
+      "market": "KR",
+      "in_bitunix_catalog": false,
+      "bitunix_tickers": [],
+      "linked_etfs": [
+        "KORUUSDT"
+      ]
+    },
+    "IDCOT20": {
+      "underlying_id": "IDCOT20",
+      "name": "ICE U.S. Treasury 20+ Year Bond Index",
+      "type": "bond_index",
+      "market": "US",
+      "in_bitunix_catalog": false,
+      "bitunix_tickers": [],
+      "linked_etfs": [
+        "TMFUSDT",
+        "TBTUSDT"
+      ]
+    },
+    "SPVIXSTR": {
+      "underlying_id": "SPVIXSTR",
+      "name": "S&P 500 VIX Short-Term Futures Index",
+      "type": "volatility_index",
+      "market": "US",
+      "in_bitunix_catalog": false,
+      "bitunix_tickers": [],
+      "linked_etfs": [
+        "UVXYUSDT"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "SOXXUSDT",
+      "relationship_type": "sector_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "MVIS_SMH",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "SMHUSDT",
+      "relationship_type": "sector_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "GLOBAL_MEMORY_BASKET",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "sector_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "SPX",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "SPYUSDT",
+      "relationship_type": "index_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "QQQUSDT",
+      "relationship_type": "index_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "RUT",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "IWMUSDT",
+      "relationship_type": "index_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "IXE",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "XLEUSDT",
+      "relationship_type": "sector_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "SPSIBI",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "XBIUSDT",
+      "relationship_type": "sector_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "MS_AI_SELECT",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "ARTYUSDT",
+      "relationship_type": "thematic_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "GXSHLDN",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "SHLDUSDT",
+      "relationship_type": "thematic_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "MVGDXTR",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "GDXUSDT",
+      "relationship_type": "sector_tracker_1x",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": "SOXXUSDT",
+      "etf_ticker_bitunix": "SOXLUSDT",
+      "relationship_type": "sector_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": "SOXXUSDT",
+      "etf_ticker_bitunix": "SOXSUSDT",
+      "relationship_type": "sector_inverse",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "MRVL",
+      "underlying_bitunix_ticker": "MRVLUSDT",
+      "etf_ticker_bitunix": "MVLLUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "SNDK",
+      "underlying_bitunix_ticker": "SNDKUSDT",
+      "etf_ticker_bitunix": "SNXXUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "MU",
+      "underlying_bitunix_ticker": "MUUSDT",
+      "etf_ticker_bitunix": "MUUUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "000660.KS",
+      "underlying_bitunix_ticker": "SKHYNIXUSDT",
+      "etf_ticker_bitunix": "CSOPSKHYNIX2LUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "005930.KS",
+      "underlying_bitunix_ticker": "SAMSUNGUSDT",
+      "etf_ticker_bitunix": "CSOPSAMSUNG2LUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": "QQQUSDT",
+      "etf_ticker_bitunix": "TQQQUSDT",
+      "relationship_type": "index_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": "QQQUSDT",
+      "etf_ticker_bitunix": "SQQQUSDT",
+      "relationship_type": "index_inverse",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "RUT",
+      "underlying_bitunix_ticker": "IWMUSDT",
+      "etf_ticker_bitunix": "TZAUSDT",
+      "relationship_type": "index_inverse",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "NVDA",
+      "underlying_bitunix_ticker": "NVDAUSDT",
+      "etf_ticker_bitunix": "NVDLUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "AMD",
+      "underlying_bitunix_ticker": "AMDUSDT",
+      "etf_ticker_bitunix": "AMDLUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "AMD",
+      "underlying_bitunix_ticker": "AMDUSDT",
+      "etf_ticker_bitunix": "DAMDUSDT",
+      "relationship_type": "single_stock_inverse",
+      "leverage": -2.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "INTC",
+      "underlying_bitunix_ticker": "INTCUSDT",
+      "etf_ticker_bitunix": "INTWUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "TSLA",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "TSLLUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "MSTR",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "MSTUUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "ANT",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "ANUUUSDT",
+      "relationship_type": "single_stock_leveraged",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "MSCI_KR_25_50",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "KORUUSDT",
+      "relationship_type": "country_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "IDCOT20",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "TMFUSDT",
+      "relationship_type": "bond_index_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "IDCOT20",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "TBTUSDT",
+      "relationship_type": "bond_index_inverse",
+      "leverage": -2.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "SPVIXSTR",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "UVXYUSDT",
+      "relationship_type": "volatility_futures_leveraged",
+      "leverage": 1.5,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": true
+    },
+    {
+      "underlying_id": "000660.KS",
+      "underlying_bitunix_ticker": "SKHYUSDT",
+      "etf_ticker_bitunix": "CSOPSKHYNIX2LUSDT",
+      "relationship_type": "single_stock_adr_proxy",
+      "leverage": 2.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": false
+    },
+    {
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": "SOXXUSDT",
+      "etf_ticker_bitunix": "SOXLUSDT",
+      "relationship_type": "benchmark_proxy_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": false
+    },
+    {
+      "underlying_id": "ICESEMIT",
+      "underlying_bitunix_ticker": "SOXXUSDT",
+      "etf_ticker_bitunix": "SOXSUSDT",
+      "relationship_type": "benchmark_proxy_inverse",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": false
+    },
+    {
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": "QQQUSDT",
+      "etf_ticker_bitunix": "TQQQUSDT",
+      "relationship_type": "benchmark_proxy_leveraged",
+      "leverage": 3.0,
+      "direction": "LONG",
+      "daily_reset": true,
+      "is_primary": false
+    },
+    {
+      "underlying_id": "NDX",
+      "underlying_bitunix_ticker": "QQQUSDT",
+      "etf_ticker_bitunix": "SQQQUSDT",
+      "relationship_type": "benchmark_proxy_inverse",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": false
+    },
+    {
+      "underlying_id": "RUT",
+      "underlying_bitunix_ticker": "IWMUSDT",
+      "etf_ticker_bitunix": "TZAUSDT",
+      "relationship_type": "benchmark_proxy_inverse",
+      "leverage": -3.0,
+      "direction": "SHORT",
+      "daily_reset": true,
+      "is_primary": false
+    },
+    {
+      "underlying_id": "005930.KS",
+      "underlying_bitunix_ticker": "SAMSUNGUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 25.3
+    },
+    {
+      "underlying_id": "000660.KS",
+      "underlying_bitunix_ticker": "SKHYNIXUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 24.9
+    },
+    {
+      "underlying_id": "000660.KS",
+      "underlying_bitunix_ticker": "SKHYUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 24.9
+    },
+    {
+      "underlying_id": "MU",
+      "underlying_bitunix_ticker": "MUUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 23.82
+    },
+    {
+      "underlying_id": "688825.SH",
+      "underlying_bitunix_ticker": "CXMTUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 5.56
+    },
+    {
+      "underlying_id": "STX",
+      "underlying_bitunix_ticker": "STXXUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 4.59
+    },
+    {
+      "underlying_id": "WDC",
+      "underlying_bitunix_ticker": "WDCUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 4.44
+    },
+    {
+      "underlying_id": "SNDK",
+      "underlying_bitunix_ticker": "SNDKUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 3.67
+    },
+    {
+      "underlying_id": "603986.SH",
+      "underlying_bitunix_ticker": "GIGADEVUSDT",
+      "etf_ticker_bitunix": "DRAMUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 0.89
+    },
+    {
+      "underlying_id": "AVGO",
+      "underlying_bitunix_ticker": "AVGOUSDT",
+      "etf_ticker_bitunix": "ARTYUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 5.12
+    },
+    {
+      "underlying_id": "ANT",
+      "underlying_bitunix_ticker": null,
+      "etf_ticker_bitunix": "ARTYUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 5.06
+    },
+    {
+      "underlying_id": "NVDA",
+      "underlying_bitunix_ticker": "NVDAUSDT",
+      "etf_ticker_bitunix": "ARTYUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 4.83
+    },
+    {
+      "underlying_id": "AMD",
+      "underlying_bitunix_ticker": "AMDUSDT",
+      "etf_ticker_bitunix": "ARTYUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 4.66
+    },
+    {
+      "underlying_id": "MU",
+      "underlying_bitunix_ticker": "MUUSDT",
+      "etf_ticker_bitunix": "ARTYUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 4.65
+    },
+    {
+      "underlying_id": "MRVL",
+      "underlying_bitunix_ticker": "MRVLUSDT",
+      "etf_ticker_bitunix": "ARTYUSDT",
+      "relationship_type": "basket_top_constituent",
+      "leverage": 1.0,
+      "direction": "LONG",
+      "daily_reset": false,
+      "is_primary": false,
+      "approx_weight_pct": 4.51
+    }
+  ]
+}
