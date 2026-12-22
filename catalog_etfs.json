@@ -1,19 +1,20 @@
 {
   "metadata": {
-    "schema_version": "1.2.0",
-    "catalog_name": "Bitunix Semis & ETFs Relational Catalog",
+    "schema_version": "1.3.0",
+    "catalog_name": "Bitunix Global Stocks & ETFs Relational Catalog",
     "exchange": "Bitunix",
     "product_type": "USDT-M Stock & ETF Perpetuals (TradFi)",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-22",
     "counts": {
-      "total_bitunix_contracts": 69,
-      "stocks_total": 37,
-      "stocks_semiconductor_pure": 27,
+      "total_bitunix_contracts": 209,
+      "stocks_total": 177,
+      "stocks_semiconductor_pure": 29,
       "stocks_semiconductor_adjacent": 10,
+      "stocks_other_sectors": 138,
       "etfs_total": 32,
       "etfs_1x": 11,
       "etfs_leveraged_or_inverse": 21,
-      "underlyings_total": 53,
+      "underlyings_total": 191,
       "relations_total": 53,
       "relations_primary": 32,
       "relations_secondary_or_constituent": 21
@@ -43,6 +44,26 @@
         "bitunix_ticker": "CHIP/USDT",
         "is_equity": false,
         "note": "Par spot cripto (USD.AI); NO es un índice ni ETF de semiconductores."
+      },
+      {
+        "bitunix_ticker": "BBXUSDT",
+        "is_equity": true,
+        "note": "BlackBerry Limited (NYSE: BB) cotiza en Bitunix como BBXUSDT para evitar colisión con el token cripto BBUSDT (BounceBit)."
+      },
+      {
+        "bitunix_ticker": "USDEXUSDT",
+        "is_equity": true,
+        "note": "StablecoinX, Inc. (NASDAQ: USDE) cotiza en Bitunix como USDEXUSDT para evitar colisión con la stablecoin USDe."
+      },
+      {
+        "bitunix_ticker": "BRKBUSDT",
+        "is_equity": true,
+        "note": "Berkshire Hathaway Class B cotiza en NYSE como BRK.B y en Bitunix como BRKBUSDT."
+      },
+      {
+        "bitunix_ticker": "BYDUSDT",
+        "is_equity": true,
+        "note": "Corresponde a BYD Company Limited en Hong Kong (HKEX: 01211), NO a Boyd Gaming (NYSE: BYD)."
       }
     ],
     "internal_aliases_map": {
@@ -580,6 +601,1834 @@
       "exchange_label": "NASDAQ",
       "bitunix_section": "U.S.-Stocks",
       "underlying_id": "SMCI",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AAPLUSDT",
+      "symbol": "AAPL",
+      "company": "Apple Inc.",
+      "sub_segment": "Ecosistema hardware, iPhone, servicios y Apple Silicon",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AAPL",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AMZNUSDT",
+      "symbol": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "sub_segment": "Cloud (AWS), e-commerce global e infraestructura de IA",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AMZN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "GOOGLUSDT",
+      "symbol": "GOOGL",
+      "company": "Alphabet Inc.",
+      "sub_segment": "Búsqueda, Google Cloud, YouTube, Waymo y DeepMind IA",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "GOOGL",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "METAUSDT",
+      "symbol": "META",
+      "company": "Meta Platforms, Inc.",
+      "sub_segment": "Redes sociales, publicidad digital, IA open-source (Llama) y realidad mixta",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "META",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MSFTUSDT",
+      "symbol": "MSFT",
+      "company": "Microsoft Corporation",
+      "sub_segment": "Cloud empresarial (Azure), software SaaS y copilotos de IA",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MSFT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NFLXUSDT",
+      "symbol": "NFLX",
+      "company": "Netflix, Inc.",
+      "sub_segment": "Streaming global, contenido original y publicidad conectada",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NFLX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ORCLUSDT",
+      "symbol": "ORCL",
+      "company": "Oracle Corporation",
+      "sub_segment": "Bases de datos empresariales y clusters cloud OCI para IA",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ORCL",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "IBMUSDT",
+      "symbol": "IBM",
+      "company": "International Business Machines Corp.",
+      "sub_segment": "Nube híbrida (Red Hat), consultoría empresarial y computación cuántica",
+      "category": "Big Tech & Cloud",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "IBM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "PLTRUSDT",
+      "symbol": "PLTR",
+      "company": "Palantir Technologies Inc.",
+      "sub_segment": "Plataformas de IA empresarial y defensa (AIP, Gotham, Foundry)",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "PLTR",
+      "linked_etfs": [],
+      "basket_exposure_etfs": [
+        "ARTYUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "CRWVUSDT",
+      "symbol": "CRWV",
+      "company": "CoreWeave, Inc.",
+      "sub_segment": "Neocloud especializada en clusters de GPUs para entrenamiento e inferencia de IA",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CRWV",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NBISUSDT",
+      "symbol": "NBIS",
+      "company": "Nebius Group N.V.",
+      "sub_segment": "Infraestructura cloud de IA full-stack y clusters de GPUs",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NBIS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CBRSUSDT",
+      "symbol": "CBRS",
+      "company": "Cerebras Systems, Inc.",
+      "sub_segment": "Aceleradores de IA wafer-scale (WSE) e inferencia ultrarrápida",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CBRS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "APLDUSDT",
+      "symbol": "APLD",
+      "company": "Applied Digital Corporation",
+      "sub_segment": "Centros de datos de alta densidad para HPC e IA",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "APLD",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "IRENUSDT",
+      "symbol": "IREN",
+      "company": "IREN Limited",
+      "sub_segment": "Centros de datos con energía renovable para IA cloud y minería BTC",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "IREN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "VRTUSDT",
+      "symbol": "VRT",
+      "company": "Vertiv Holdings Co.",
+      "sub_segment": "Refrigeración líquida y energía crítica para centros de datos de IA",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "VRT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": [
+        "ARTYUSDT"
+      ]
+    },
+    {
+      "ticker_bitunix": "ANETUSDT",
+      "symbol": "ANET",
+      "company": "Arista Networks, Inc.",
+      "sub_segment": "Switches Ethernet de alta velocidad para centros de datos cloud e IA",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ANET",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "DELLUSDT",
+      "symbol": "DELL",
+      "company": "Dell Technologies Inc.",
+      "sub_segment": "Servidores de IA, almacenamiento empresarial y PCs",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "DELL",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "HPEUSDT",
+      "symbol": "HPE",
+      "company": "Hewlett Packard Enterprise Co.",
+      "sub_segment": "Servidores HPC/IA, supercómputo y redes empresariales",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "HPE",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CSCOUSDT",
+      "symbol": "CSCO",
+      "company": "Cisco Systems, Inc.",
+      "sub_segment": "Redes empresariales, infraestructura de internet y observabilidad (Splunk)",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CSCO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "GLWUSDT",
+      "symbol": "GLW",
+      "company": "Corning Incorporated",
+      "sub_segment": "Fibra óptica para centros de datos de IA y vidrios especiales",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "GLW",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "FLEXUSDT",
+      "symbol": "FLEX",
+      "company": "Flex Ltd.",
+      "sub_segment": "Manufactura electrónica (EMS) y racks de energía para data centers",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "FLEX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SHAZUSDT",
+      "symbol": "SHAZ",
+      "company": "SharonAI Holdings, Inc.",
+      "sub_segment": "Infraestructura de cómputo GPU y servicios cloud para IA",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SHAZ",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AGPUUSDT",
+      "symbol": "AGPU",
+      "company": "Axe Compute Inc.",
+      "sub_segment": "Infraestructura descentralizada y cómputo GPU para cargas de IA",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AGPU",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SNPSUSDT",
+      "symbol": "SNPS",
+      "company": "Synopsys, Inc.",
+      "sub_segment": "Software EDA líder e IP para diseño y verificación de semiconductores",
+      "category": "semiconductor_pure",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SNPS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NOKUSDT",
+      "symbol": "NOK",
+      "company": "Nokia Oyj (ADR)",
+      "sub_segment": "Infraestructura de redes 5G, fibra óptica y conectividad cloud",
+      "category": "AI Infrastructure",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NOK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ADBEUSDT",
+      "symbol": "ADBE",
+      "company": "Adobe Inc.",
+      "sub_segment": "Software creativo (Creative Cloud), IA generativa (Firefly) y marketing digital",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ADBE",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CRMUSDT",
+      "symbol": "CRM",
+      "company": "Salesforce, Inc.",
+      "sub_segment": "CRM cloud líder empresarial y agentes autónomos de IA (Agentforce)",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CRM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NOWUSDT",
+      "symbol": "NOW",
+      "company": "ServiceNow, Inc.",
+      "sub_segment": "Automatización de flujos de trabajo empresariales e ITSM con IA",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NOW",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SNOWUSDT",
+      "symbol": "SNOW",
+      "company": "Snowflake Inc.",
+      "sub_segment": "Nube de datos empresarial (Data Cloud) y analítica para IA",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SNOW",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "DDOGUSDT",
+      "symbol": "DDOG",
+      "company": "Datadog, Inc.",
+      "sub_segment": "Observabilidad cloud, monitoreo de infraestructura y seguridad APM",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "DDOG",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MDBUSDT",
+      "symbol": "MDB",
+      "company": "MongoDB, Inc.",
+      "sub_segment": "Base de datos documental cloud (Atlas) para aplicaciones modernas e IA",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MDB",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TEAMUSDT",
+      "symbol": "TEAM",
+      "company": "Atlassian Corporation",
+      "sub_segment": "Software de colaboración y desarrollo ágil (Jira, Confluence)",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TEAM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "GTLBUSDT",
+      "symbol": "GTLB",
+      "company": "GitLab Inc.",
+      "sub_segment": "Plataforma DevSecOps integral para ciclo de vida de software",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "GTLB",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "PATHUSDT",
+      "symbol": "PATH",
+      "company": "UiPath Inc.",
+      "sub_segment": "Automatización robótica de procesos (RPA) y automatización agéntica",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "PATH",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "APPUSDT",
+      "symbol": "APP",
+      "company": "AppLovin Corporation",
+      "sub_segment": "Motor de publicidad móvil e IA (AXON) y monetización de apps",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "APP",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ACNUSDT",
+      "symbol": "ACN",
+      "company": "Accenture plc",
+      "sub_segment": "Consultoría tecnológica global, transformación cloud e integración de IA",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ACN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ZMUSDT",
+      "symbol": "ZM",
+      "company": "Zoom Communications, Inc.",
+      "sub_segment": "Comunicaciones unificadas, videoconferencia y contact center con IA",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ZM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TEMUSDT",
+      "symbol": "TEM",
+      "company": "Tempus AI, Inc.",
+      "sub_segment": "Medicina de precisión, genómica y analítica clínica impulsada por IA",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TEM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BSPUSDT",
+      "symbol": "BSP",
+      "company": "Bending Spoons S.p.A.",
+      "sub_segment": "Conglomerado de software digital y apps de consumo/productividad",
+      "category": "AI & Software",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BSP",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AKAMUSDT",
+      "symbol": "AKAM",
+      "company": "Akamai Technologies, Inc.",
+      "sub_segment": "Red de entrega de contenido (CDN), edge computing y ciberseguridad",
+      "category": "Cybersecurity",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AKAM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NETUSDT",
+      "symbol": "NET",
+      "company": "Cloudflare, Inc.",
+      "sub_segment": "Seguridad de red global, Zero Trust, CDN y Workers IA en el borde",
+      "category": "Cybersecurity",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NET",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "FTNTUSDT",
+      "symbol": "FTNT",
+      "company": "Fortinet, Inc.",
+      "sub_segment": "Firewalls de nueva generación, SASE y ciberseguridad convergente",
+      "category": "Cybersecurity",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "FTNT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ZSUSDT",
+      "symbol": "ZS",
+      "company": "Zscaler, Inc.",
+      "sub_segment": "Seguridad cloud nativa arquitectura Zero Trust Exchange",
+      "category": "Cybersecurity",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ZS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BBXUSDT",
+      "symbol": "BB",
+      "company": "BlackBerry Limited",
+      "sub_segment": "Software embebido automotriz (QNX) y comunicaciones seguras empresariales",
+      "category": "Cybersecurity",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BB",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MSTRUSDT",
+      "symbol": "MSTR",
+      "company": "Strategy Inc. (MicroStrategy)",
+      "sub_segment": "Tesorería corporativa de Bitcoin y software de inteligencia de negocio",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MSTR",
+      "linked_etfs": [
+        "MSTUUSDT"
+      ],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "COINUSDT",
+      "symbol": "COIN",
+      "company": "Coinbase Global, Inc.",
+      "sub_segment": "Exchange regulado de criptoactivos, custodia institucional y red Base",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "COIN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CRCLUSDT",
+      "symbol": "CRCL",
+      "company": "Circle Internet Group, Inc.",
+      "sub_segment": "Emisor de stablecoins reguladas (USDC) e infraestructura de pagos digitales",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CRCL",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "HOODUSDT",
+      "symbol": "HOOD",
+      "company": "Robinhood Markets, Inc.",
+      "sub_segment": "Bróker minorista sin comisiones de acciones, opciones y cripto",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "HOOD",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MARAUSDT",
+      "symbol": "MARA",
+      "company": "MARA Holdings, Inc.",
+      "sub_segment": "Minería de Bitcoin a gran escala e infraestructura energética digital",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MARA",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "HUTUSDT",
+      "symbol": "HUT",
+      "company": "Hut 8 Corp.",
+      "sub_segment": "Infraestructura energética, centros de datos HPC/IA y minería Bitcoin",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "HUT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "USDEXUSDT",
+      "symbol": "USDE",
+      "company": "StablecoinX, Inc.",
+      "sub_segment": "Tesorería institucional e infraestructura vinculada al ecosistema USDe/Ethena",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "USDE",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SECZUSDT",
+      "symbol": "SECZ",
+      "company": "Securitize Corp.",
+      "sub_segment": "Tokenización institucional de activos del mundo real (RWA) y valores digitales",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SECZ",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BNCUSDT",
+      "symbol": "BNC",
+      "company": "BNB Standard Corporation",
+      "sub_segment": "Tesorería corporativa enfocada en activos digitales (BNB)",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BNC",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CYPHUSDT",
+      "symbol": "CYPH",
+      "company": "Cypherpunk Technologies Inc.",
+      "sub_segment": "Tecnología de privacidad digital y tesorería cripto",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CYPH",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "PYPLUSDT",
+      "symbol": "PYPL",
+      "company": "PayPal Holdings, Inc.",
+      "sub_segment": "Pagos digitales globales, Venmo, Braintree y checkout online",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "PYPL",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "PAYPUSDT",
+      "symbol": "PAYP",
+      "company": "PayPay Corporation (ADR)",
+      "sub_segment": "Super-app líder de pagos móviles QR y servicios financieros en Japón",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "PAYP",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SOFIUSDT",
+      "symbol": "SOFI",
+      "company": "SoFi Technologies, Inc.",
+      "sub_segment": "Banca digital integral, préstamos, inversiones y plataforma Galileo",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SOFI",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NUUSDT",
+      "symbol": "NU",
+      "company": "Nu Holdings Ltd.",
+      "sub_segment": "Neobanco digital líder en Latinoamérica (Nubank)",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NU",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "FUTUUSDT",
+      "symbol": "FUTU",
+      "company": "Futu Holdings Limited (ADR)",
+      "sub_segment": "Plataforma digital de corretaje y gestión patrimonial (moomoo)",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "FUTU",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "IBKRUSDT",
+      "symbol": "IBKR",
+      "company": "Interactive Brokers Group, Inc.",
+      "sub_segment": "Bróker electrónico global multiactivo para inversores y profesionales",
+      "category": "Crypto & Fintech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "IBKR",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "VUSDT",
+      "symbol": "V",
+      "company": "Visa Inc.",
+      "sub_segment": "Red global líder de procesamiento de pagos electrónicos",
+      "category": "Banks & Finance",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "V",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BRKBUSDT",
+      "symbol": "BRK.B",
+      "company": "Berkshire Hathaway Inc. (Class B)",
+      "sub_segment": "Conglomerado financiero, seguros, ferrocarriles, energía y cartera de valor",
+      "category": "Banks & Finance",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BRK.B",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "JPMUSDT",
+      "symbol": "JPM",
+      "company": "JPMorgan Chase & Co.",
+      "sub_segment": "Banco universal líder en EE. UU., banca de inversión y gestión de activos",
+      "category": "Banks & Finance",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "JPM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BACUSDT",
+      "symbol": "BAC",
+      "company": "Bank of America Corporation",
+      "sub_segment": "Banca minorista, corporativa, gestión patrimonial (Merrill) y mercados",
+      "category": "Banks & Finance",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BAC",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "GSUSDT",
+      "symbol": "GS",
+      "company": "The Goldman Sachs Group, Inc.",
+      "sub_segment": "Banca de inversión global, trading institucional y gestión de activos",
+      "category": "Banks & Finance",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "GS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BXUSDT",
+      "symbol": "BX",
+      "company": "Blackstone Inc.",
+      "sub_segment": "Gestor global líder de activos alternativos (private equity, crédito, real estate)",
+      "category": "Banks & Finance",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TSLAUSDT",
+      "symbol": "TSLA",
+      "company": "Tesla, Inc.",
+      "sub_segment": "Vehículos eléctricos, conducción autónoma (FSD), energía y robótica (Optimus)",
+      "category": "EV & Mobility",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TSLA",
+      "linked_etfs": [
+        "TSLLUSDT"
+      ],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "RIVNUSDT",
+      "symbol": "RIVN",
+      "company": "Rivian Automotive, Inc.",
+      "sub_segment": "Vehículos eléctricos todoterreno (R1/R2) y furgonetas comerciales",
+      "category": "EV & Mobility",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "RIVN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NIOUSDT",
+      "symbol": "NIO",
+      "company": "NIO Inc. (ADR)",
+      "sub_segment": "Vehículos eléctricos premium chinos y red de intercambio de baterías",
+      "category": "EV & Mobility",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NIO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "UBERUSDT",
+      "symbol": "UBER",
+      "company": "Uber Technologies, Inc.",
+      "sub_segment": "Movilidad urbana bajo demanda, delivery (Uber Eats) y logística",
+      "category": "EV & Mobility",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "UBER",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BOTUSDT",
+      "symbol": "BOT",
+      "company": "RoboStrategy, Inc.",
+      "sub_segment": "Vehículo cotizado enfocado en robótica y automatización estratégica",
+      "category": "Robotics & Quantum",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BOT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "IONQUSDT",
+      "symbol": "IONQ",
+      "company": "IonQ, Inc.",
+      "sub_segment": "Computación cuántica de iones atrapados y redes cuánticas",
+      "category": "Robotics & Quantum",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "IONQ",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "QBTSUSDT",
+      "symbol": "QBTS",
+      "company": "D-Wave Quantum Inc.",
+      "sub_segment": "Sistemas de recocido cuántico (quantum annealing) y servicios cloud",
+      "category": "Robotics & Quantum",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "QBTS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "INFQUSDT",
+      "symbol": "INFQ",
+      "company": "Infleqtion, Inc.",
+      "sub_segment": "Tecnología cuántica de átomos neutros, sensores y relojes cuánticos",
+      "category": "Robotics & Quantum",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "INFQ",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SPCXUSDT",
+      "symbol": "SPCX",
+      "company": "Space Exploration Technologies Corp.",
+      "sub_segment": "Lanzadores reutilizables (Falcon/Starship) e internet satelital Starlink",
+      "category": "Space & Defense",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SPCX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "RKLBUSDT",
+      "symbol": "RKLB",
+      "company": "Rocket Lab Corporation",
+      "sub_segment": "Lanzamiento orbital (Electron/Neutron) y sistemas espaciales end-to-end",
+      "category": "Space & Defense",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "RKLB",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ASTSUSDT",
+      "symbol": "ASTS",
+      "company": "AST SpaceMobile, Inc.",
+      "sub_segment": "Red satelital de banda ancha celular directa a teléfonos móviles",
+      "category": "Space & Defense",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ASTS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "RDWUSDT",
+      "symbol": "RDW",
+      "company": "Redwire Corporation",
+      "sub_segment": "Infraestructura espacial, aviónica, paneles solares y manufactura en órbita",
+      "category": "Space & Defense",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "RDW",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ONDSUSDT",
+      "symbol": "ONDS",
+      "company": "Ondas Holdings Inc.",
+      "sub_segment": "Redes inalámbricas privadas industriales y drones autónomos de seguridad",
+      "category": "Space & Defense",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "ONDS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "XOMUSDT",
+      "symbol": "XOM",
+      "company": "Exxon Mobil Corporation",
+      "sub_segment": "Petróleo y gas integrado global, refinación y químicos",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "XOM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "OXYUSDT",
+      "symbol": "OXY",
+      "company": "Occidental Petroleum Corporation",
+      "sub_segment": "Exploración y producción de hidrocarburos y captura directa de carbono",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "OXY",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CEGUSDT",
+      "symbol": "CEG",
+      "company": "Constellation Energy Corporation",
+      "sub_segment": "Mayor operador de energía nuclear libre de carbono en EE. UU. para data centers",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CEG",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "VSTUSDT",
+      "symbol": "VST",
+      "company": "Vistra Corp.",
+      "sub_segment": "Generación eléctrica nuclear, gas natural y almacenamiento de energía",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "VST",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "GEVUSDT",
+      "symbol": "GEV",
+      "company": "GE Vernova Inc.",
+      "sub_segment": "Turbinas de gas, energía eólica y electrificación de redes eléctricas",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "GEV",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "OKLOUSDT",
+      "symbol": "OKLO",
+      "company": "Oklo Inc.",
+      "sub_segment": "Reactores nucleares modulares avanzados de fisión rápida (SMR)",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "OKLO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SMRUSDT",
+      "symbol": "SMR",
+      "company": "NuScale Power Corporation",
+      "sub_segment": "Diseño y comercialización de reactores nucleares modulares pequeños (SMR)",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SMR",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BEUSDT",
+      "symbol": "BE",
+      "company": "Bloom Energy Corporation",
+      "sub_segment": "Celdas de combustible de óxido sólido para generación eléctrica on-site",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BE",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "FLNCUSDT",
+      "symbol": "FLNC",
+      "company": "Fluence Energy, Inc.",
+      "sub_segment": "Sistemas de almacenamiento de energía en baterías a escala de red",
+      "category": "Energy & Utilities",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "FLNC",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CATUSDT",
+      "symbol": "CAT",
+      "company": "Caterpillar Inc.",
+      "sub_segment": "Maquinaria pesada de construcción, minería y generadores de potencia",
+      "category": "Industrials & Materials",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CAT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MPUSDT",
+      "symbol": "MP",
+      "company": "MP Materials Corp.",
+      "sub_segment": "Minería y refinación integrada de tierras raras e imanes en Norteamérica",
+      "category": "Industrials & Materials",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MP",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "USARUSDT",
+      "symbol": "USAR",
+      "company": "USA Rare Earth, Inc.",
+      "sub_segment": "Suministro doméstico de tierras raras e imanes de neodimio en EE. UU.",
+      "category": "Industrials & Materials",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "USAR",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CRMLUSDT",
+      "symbol": "CRML",
+      "company": "Critical Metals Corp.",
+      "sub_segment": "Exploración y desarrollo de litio y tierras raras estratégicas",
+      "category": "Industrials & Materials",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CRML",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "LLYUSDT",
+      "symbol": "LLY",
+      "company": "Eli Lilly and Company",
+      "sub_segment": "Farmacéutica líder en metabolismo/GLP-1 (Mounjaro, Zepbound) y oncología",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "LLY",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NVOUSDT",
+      "symbol": "NVO",
+      "company": "Novo Nordisk A/S (ADR)",
+      "sub_segment": "Líder global en diabetes y obesidad GLP-1 (Ozempic, Wegovy)",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NVO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "UNHUSDT",
+      "symbol": "UNH",
+      "company": "UnitedHealth Group Incorporated",
+      "sub_segment": "Seguros de salud administrados y servicios clínicos/datos (Optum)",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "UNH",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "JNJUSDT",
+      "symbol": "JNJ",
+      "company": "Johnson & Johnson",
+      "sub_segment": "Farmacéutica innovadora (inmunología, oncología) y tecnología médica",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "JNJ",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MRKUSDT",
+      "symbol": "MRK",
+      "company": "Merck & Co., Inc.",
+      "sub_segment": "Farmacéutica global líder en inmunoterapia oncológica (Keytruda) y vacunas",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MRK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AMGNUSDT",
+      "symbol": "AMGN",
+      "company": "Amgen Inc.",
+      "sub_segment": "Biotecnología biofarmacéutica en oncología, cardiología e inflamación",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AMGN",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "PFEUSDT",
+      "symbol": "PFE",
+      "company": "Pfizer Inc.",
+      "sub_segment": "Farmacéutica global diversificada en vacunas, oncología y medicina interna",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "PFE",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MDTUSDT",
+      "symbol": "MDT",
+      "company": "Medtronic plc",
+      "sub_segment": "Dispositivos médicos cardiovasculares, neurociencia y cirugía robótica",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MDT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MRNAUSDT",
+      "symbol": "MRNA",
+      "company": "Moderna, Inc.",
+      "sub_segment": "Plataforma biotecnológica de vacunas y terapias de ARNm",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MRNA",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "VKTXUSDT",
+      "symbol": "VKTX",
+      "company": "Viking Therapeutics, Inc.",
+      "sub_segment": "Biotecnología clínica en terapias metabólicas y agonistas GLP-1/GIP",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "VKTX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TWSTUSDT",
+      "symbol": "TWST",
+      "company": "Twist Bioscience Corporation",
+      "sub_segment": "Síntesis de ADN en silicio para biología sintética y genómica",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TWST",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "HIMSUSDT",
+      "symbol": "HIMS",
+      "company": "Hims & Hers Health, Inc.",
+      "sub_segment": "Telesalud directa al consumidor y tratamientos personalizados",
+      "category": "Healthcare & Biotech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "HIMS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "WMTUSDT",
+      "symbol": "WMT",
+      "company": "Walmart Inc.",
+      "sub_segment": "Minorista omnicanal líder global, supermercados y e-commerce",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "WMT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "COSTUSDT",
+      "symbol": "COST",
+      "company": "Costco Wholesale Corporation",
+      "sub_segment": "Clubes de precios por membresía con alta rotación global",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "COST",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "HDUSDT",
+      "symbol": "HD",
+      "company": "The Home Depot, Inc.",
+      "sub_segment": "Líder minorista en mejoras del hogar y suministros de construcción",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "HD",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MCDUSDT",
+      "symbol": "MCD",
+      "company": "McDonald's Corporation",
+      "sub_segment": "Cadena global de restaurantes de servicio rápido y franquicias",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MCD",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "KOUSDT",
+      "symbol": "KO",
+      "company": "The Coca-Cola Company",
+      "sub_segment": "Bebidas no alcohólicas globales y marcas de consumo masivo",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "KO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "PEPUSDT",
+      "symbol": "PEP",
+      "company": "PepsiCo, Inc.",
+      "sub_segment": "Bebidas globales y snacks envasados (Frito-Lay, Quaker)",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "PEP",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NKEUSDT",
+      "symbol": "NKE",
+      "company": "NIKE, Inc.",
+      "sub_segment": "Calzado deportivo, indumentaria atlética y marca global",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "NKE",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "DISUSDT",
+      "symbol": "DIS",
+      "company": "The Walt Disney Company",
+      "sub_segment": "Entretenimiento global, parques temáticos, estudios y streaming (Disney+/ESPN)",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "DIS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SONYUSDT",
+      "symbol": "SONY",
+      "company": "Sony Group Corporation (ADR)",
+      "sub_segment": "Gaming (PlayStation), sensores de imagen, música y entretenimiento",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SONY",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TTWOUSDT",
+      "symbol": "TTWO",
+      "company": "Take-Two Interactive Software, Inc.",
+      "sub_segment": "Desarrollo y publicación de videojuegos AAA (Rockstar/GTA, 2K)",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "TTWO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "RBLXUSDT",
+      "symbol": "RBLX",
+      "company": "Roblox Corporation",
+      "sub_segment": "Plataforma inmersiva de videojuegos sociales y economía de creadores",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "RBLX",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "RDDTUSDT",
+      "symbol": "RDDT",
+      "company": "Reddit, Inc.",
+      "sub_segment": "Red social de comunidades, publicidad digital y licenciamiento de datos IA",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "RDDT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "RUMUSDT",
+      "symbol": "RUM",
+      "company": "Rumble Inc.",
+      "sub_segment": "Plataforma de video online y servicios de infraestructura cloud",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "RUM",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "DJTUSDT",
+      "symbol": "DJT",
+      "company": "Trump Media & Technology Group Corp.",
+      "sub_segment": "Plataforma social (Truth Social), streaming y medios digitales",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "DJT",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "AMCUSDT",
+      "symbol": "AMC",
+      "company": "AMC Entertainment Holdings, Inc.",
+      "sub_segment": "Cadena de salas de cine y exhibición cinematográfica",
+      "category": "Media & Gaming",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "AMC",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "GMEUSDT",
+      "symbol": "GME",
+      "company": "GameStop Corp.",
+      "sub_segment": "Minorista especializado en videojuegos, coleccionables y comercio electrónico",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "GME",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "GPROUSDT",
+      "symbol": "GPRO",
+      "company": "GoPro, Inc.",
+      "sub_segment": "Cámaras de acción portátiles, accesorios y suscripción cloud",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "GPRO",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SHOPUSDT",
+      "symbol": "SHOP",
+      "company": "Shopify Inc.",
+      "sub_segment": "Infraestructura global de comercio electrónico y pagos para comercios",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "SHOP",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MELIUSDT",
+      "symbol": "MELI",
+      "company": "MercadoLibre, Inc.",
+      "sub_segment": "E-commerce y fintech (Mercado Pago) líder en Latinoamérica",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "MELI",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "EBAYUSDT",
+      "symbol": "EBAY",
+      "company": "eBay Inc.",
+      "sub_segment": "Marketplace global de comercio electrónico y coleccionables",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "EBAY",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "CVNAUSDT",
+      "symbol": "CVNA",
+      "company": "Carvana Co.",
+      "sub_segment": "Plataforma online de compraventa y financiamiento de vehículos usados",
+      "category": "Consumer & Retail",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "CVNA",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BABAUSDT",
+      "symbol": "BABA",
+      "company": "Alibaba Group Holding Limited (ADR)",
+      "sub_segment": "E-commerce chino, nube (Alibaba Cloud) y modelos de IA (Qwen)",
+      "category": "China & Asia Tech",
+      "market": "US",
+      "exchange_label": "NYSE",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "BABA",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "PDDUSDT",
+      "symbol": "PDD",
+      "company": "PDD Holdings Inc. (ADR)",
+      "sub_segment": "Comercio electrónico global (Pinduoduo y Temu)",
+      "category": "China & Asia Tech",
+      "market": "US",
+      "exchange_label": "NASDAQ",
+      "bitunix_section": "U.S.-Stocks",
+      "underlying_id": "PDD",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "TENCENTUSDT",
+      "symbol": "0700",
+      "company": "Tencent Holdings Limited",
+      "sub_segment": "Ecosistema WeChat, videojuegos globales, fintech y nube en China",
+      "category": "China & Asia Tech",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "0700.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "XIAOMIUSDT",
+      "symbol": "01810",
+      "company": "Xiaomi Corporation",
+      "sub_segment": "Smartphones, ecosistema IoT y vehículos eléctricos inteligentes (SU7)",
+      "category": "China & Asia Tech",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "01810.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MEITUANUSDT",
+      "symbol": "03690",
+      "company": "Meituan",
+      "sub_segment": "Super-app líder de delivery de comida y servicios locales en China",
+      "category": "China & Asia Tech",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "03690.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "KUAISHOUUSDT",
+      "symbol": "01024",
+      "company": "Kuaishou Technology",
+      "sub_segment": "Videos cortos, live-commerce y modelo generativo de video IA (Kling)",
+      "category": "China & Asia Tech",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "01024.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "BYDUSDT",
+      "symbol": "01211",
+      "company": "BYD Company Limited",
+      "sub_segment": "Líder mundial en vehículos eléctricos/híbridos y baterías Blade",
+      "category": "EV & Mobility",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "01211.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "POPMARTUSDT",
+      "symbol": "09992",
+      "company": "Pop Mart International Group Ltd.",
+      "sub_segment": "Juguetes de diseño, propiedad intelectual coleccionable (Labubu) y retail global",
+      "category": "Consumer & Retail",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "09992.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "MINIMAXUSDT",
+      "symbol": "00100",
+      "company": "MiniMax Group Inc.",
+      "sub_segment": "Laboratorio chino líder en modelos fundacionales multimodales de IA",
+      "category": "China & Asia Tech",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "00100.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "ZHIPUUSDT",
+      "symbol": "02513",
+      "company": "Zhipu AI (Z.AI Co., Ltd.)",
+      "sub_segment": "Desarrollador chino de grandes modelos de lenguaje (GLM) e IA empresarial",
+      "category": "China & Asia Tech",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "02513.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "SHEINUSDT",
+      "symbol": "00625",
+      "company": "SHEIN Global Holdings Limited",
+      "sub_segment": "Plataforma global de comercio electrónico y moda ultrarrápida bajo demanda",
+      "category": "Consumer & Retail",
+      "market": "HK",
+      "exchange_label": "HKEX",
+      "bitunix_section": "HK-Stocks",
+      "underlying_id": "00625.HK",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "HYUNDAIUSDT",
+      "symbol": "005380",
+      "company": "Hyundai Motor Company",
+      "sub_segment": "Fabricante global de automóviles, vehículos eléctricos (IONIQ) y robótica",
+      "category": "EV & Mobility",
+      "market": "KR",
+      "exchange_label": "KRX",
+      "bitunix_section": "KR-Stocks",
+      "underlying_id": "005380.KS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "NAVERUSDT",
+      "symbol": "035420",
+      "company": "NAVER Corporation",
+      "sub_segment": "Motor de búsqueda líder en Corea, nube, e-commerce y webtoons",
+      "category": "China & Asia Tech",
+      "market": "KR",
+      "exchange_label": "KRX",
+      "bitunix_section": "KR-Stocks",
+      "underlying_id": "035420.KS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "LGELECTRONICSUSDT",
+      "symbol": "066570",
+      "company": "LG Electronics Inc.",
+      "sub_segment": "Electrodomésticos, pantallas OLED, climatización HVAC y componentes EV",
+      "category": "China & Asia Tech",
+      "market": "KR",
+      "exchange_label": "KRX",
+      "bitunix_section": "KR-Stocks",
+      "underlying_id": "066570.KS",
+      "linked_etfs": [],
+      "basket_exposure_etfs": []
+    },
+    {
+      "ticker_bitunix": "UNITREEUSDT",
+      "symbol": "688836",
+      "company": "Unitree Robotics (Yushu Technology)",
+      "sub_segment": "Robótica humanoide y cuadrúpeda autónoma con IA física (SSE STAR)",
+      "category": "Robotics & Quantum",
+      "market": "CN",
+      "exchange_label": "SSE",
+      "bitunix_section": "CN-Stocks",
+      "underlying_id": "688836.SS",
       "linked_etfs": [],
       "basket_exposure_etfs": []
     }
@@ -1582,8 +3431,10 @@
       "name": "Tesla, Inc.",
       "type": "equity",
       "market": "US",
-      "in_bitunix_catalog": false,
-      "bitunix_tickers": [],
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TSLAUSDT"
+      ],
       "linked_etfs": [
         "TSLLUSDT"
       ]
@@ -1593,8 +3444,10 @@
       "name": "MicroStrategy / Strategy Inc.",
       "type": "equity",
       "market": "US",
-      "in_bitunix_catalog": false,
-      "bitunix_tickers": [],
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MSTRUSDT"
+      ],
       "linked_etfs": [
         "MSTUUSDT"
       ]
@@ -1791,6 +3644,1524 @@
       "linked_etfs": [
         "UVXYUSDT"
       ]
+    },
+    "AAPL": {
+      "underlying_id": "AAPL",
+      "name": "Apple Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AAPLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AMZN": {
+      "underlying_id": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AMZNUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "GOOGL": {
+      "underlying_id": "GOOGL",
+      "name": "Alphabet Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GOOGLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "META": {
+      "underlying_id": "META",
+      "name": "Meta Platforms, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "METAUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MSFT": {
+      "underlying_id": "MSFT",
+      "name": "Microsoft Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MSFTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NFLX": {
+      "underlying_id": "NFLX",
+      "name": "Netflix, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NFLXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ORCL": {
+      "underlying_id": "ORCL",
+      "name": "Oracle Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ORCLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "IBM": {
+      "underlying_id": "IBM",
+      "name": "International Business Machines Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "IBMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "PLTR": {
+      "underlying_id": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "PLTRUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CRWV": {
+      "underlying_id": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CRWVUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NBIS": {
+      "underlying_id": "NBIS",
+      "name": "Nebius Group N.V.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NBISUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CBRS": {
+      "underlying_id": "CBRS",
+      "name": "Cerebras Systems, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CBRSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "APLD": {
+      "underlying_id": "APLD",
+      "name": "Applied Digital Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "APLDUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "IREN": {
+      "underlying_id": "IREN",
+      "name": "IREN Limited",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "IRENUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "VRT": {
+      "underlying_id": "VRT",
+      "name": "Vertiv Holdings Co.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "VRTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ANET": {
+      "underlying_id": "ANET",
+      "name": "Arista Networks, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ANETUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "DELL": {
+      "underlying_id": "DELL",
+      "name": "Dell Technologies Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "DELLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "HPE": {
+      "underlying_id": "HPE",
+      "name": "Hewlett Packard Enterprise Co.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "HPEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CSCO": {
+      "underlying_id": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CSCOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "GLW": {
+      "underlying_id": "GLW",
+      "name": "Corning Incorporated",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GLWUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "FLEX": {
+      "underlying_id": "FLEX",
+      "name": "Flex Ltd.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "FLEXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SHAZ": {
+      "underlying_id": "SHAZ",
+      "name": "SharonAI Holdings, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SHAZUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AGPU": {
+      "underlying_id": "AGPU",
+      "name": "Axe Compute Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AGPUUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SNPS": {
+      "underlying_id": "SNPS",
+      "name": "Synopsys, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SNPSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NOK": {
+      "underlying_id": "NOK",
+      "name": "Nokia Oyj (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NOKUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ADBE": {
+      "underlying_id": "ADBE",
+      "name": "Adobe Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ADBEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CRM": {
+      "underlying_id": "CRM",
+      "name": "Salesforce, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CRMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NOW": {
+      "underlying_id": "NOW",
+      "name": "ServiceNow, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NOWUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SNOW": {
+      "underlying_id": "SNOW",
+      "name": "Snowflake Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SNOWUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "DDOG": {
+      "underlying_id": "DDOG",
+      "name": "Datadog, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "DDOGUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MDB": {
+      "underlying_id": "MDB",
+      "name": "MongoDB, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MDBUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "TEAM": {
+      "underlying_id": "TEAM",
+      "name": "Atlassian Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TEAMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "GTLB": {
+      "underlying_id": "GTLB",
+      "name": "GitLab Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GTLBUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "PATH": {
+      "underlying_id": "PATH",
+      "name": "UiPath Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "PATHUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "APP": {
+      "underlying_id": "APP",
+      "name": "AppLovin Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "APPUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ACN": {
+      "underlying_id": "ACN",
+      "name": "Accenture plc",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ACNUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ZM": {
+      "underlying_id": "ZM",
+      "name": "Zoom Communications, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ZMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "TEM": {
+      "underlying_id": "TEM",
+      "name": "Tempus AI, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TEMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BSP": {
+      "underlying_id": "BSP",
+      "name": "Bending Spoons S.p.A.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BSPUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AKAM": {
+      "underlying_id": "AKAM",
+      "name": "Akamai Technologies, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AKAMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NET": {
+      "underlying_id": "NET",
+      "name": "Cloudflare, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NETUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "FTNT": {
+      "underlying_id": "FTNT",
+      "name": "Fortinet, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "FTNTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ZS": {
+      "underlying_id": "ZS",
+      "name": "Zscaler, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ZSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BB": {
+      "underlying_id": "BB",
+      "name": "BlackBerry Limited",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BBXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "COIN": {
+      "underlying_id": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "COINUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CRCL": {
+      "underlying_id": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CRCLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "HOOD": {
+      "underlying_id": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "HOODUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MARA": {
+      "underlying_id": "MARA",
+      "name": "MARA Holdings, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MARAUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "HUT": {
+      "underlying_id": "HUT",
+      "name": "Hut 8 Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "HUTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "USDE": {
+      "underlying_id": "USDE",
+      "name": "StablecoinX, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "USDEXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SECZ": {
+      "underlying_id": "SECZ",
+      "name": "Securitize Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SECZUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BNC": {
+      "underlying_id": "BNC",
+      "name": "BNB Standard Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BNCUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CYPH": {
+      "underlying_id": "CYPH",
+      "name": "Cypherpunk Technologies Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CYPHUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "PYPL": {
+      "underlying_id": "PYPL",
+      "name": "PayPal Holdings, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "PYPLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "PAYP": {
+      "underlying_id": "PAYP",
+      "name": "PayPay Corporation (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "PAYPUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SOFI": {
+      "underlying_id": "SOFI",
+      "name": "SoFi Technologies, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SOFIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NU": {
+      "underlying_id": "NU",
+      "name": "Nu Holdings Ltd.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NUUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "FUTU": {
+      "underlying_id": "FUTU",
+      "name": "Futu Holdings Limited (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "FUTUUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "IBKR": {
+      "underlying_id": "IBKR",
+      "name": "Interactive Brokers Group, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "IBKRUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "V": {
+      "underlying_id": "V",
+      "name": "Visa Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "VUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BRK.B": {
+      "underlying_id": "BRK.B",
+      "name": "Berkshire Hathaway Inc. (Class B)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BRKBUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "JPM": {
+      "underlying_id": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "JPMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BAC": {
+      "underlying_id": "BAC",
+      "name": "Bank of America Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BACUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "GS": {
+      "underlying_id": "GS",
+      "name": "The Goldman Sachs Group, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BX": {
+      "underlying_id": "BX",
+      "name": "Blackstone Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "RIVN": {
+      "underlying_id": "RIVN",
+      "name": "Rivian Automotive, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "RIVNUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NIO": {
+      "underlying_id": "NIO",
+      "name": "NIO Inc. (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NIOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "UBER": {
+      "underlying_id": "UBER",
+      "name": "Uber Technologies, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "UBERUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BOT": {
+      "underlying_id": "BOT",
+      "name": "RoboStrategy, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BOTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "IONQ": {
+      "underlying_id": "IONQ",
+      "name": "IonQ, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "IONQUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "QBTS": {
+      "underlying_id": "QBTS",
+      "name": "D-Wave Quantum Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "QBTSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "INFQ": {
+      "underlying_id": "INFQ",
+      "name": "Infleqtion, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "INFQUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SPCX": {
+      "underlying_id": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SPCXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "RKLB": {
+      "underlying_id": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "RKLBUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ASTS": {
+      "underlying_id": "ASTS",
+      "name": "AST SpaceMobile, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ASTSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "RDW": {
+      "underlying_id": "RDW",
+      "name": "Redwire Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "RDWUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "ONDS": {
+      "underlying_id": "ONDS",
+      "name": "Ondas Holdings Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ONDSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "XOM": {
+      "underlying_id": "XOM",
+      "name": "Exxon Mobil Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "XOMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "OXY": {
+      "underlying_id": "OXY",
+      "name": "Occidental Petroleum Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "OXYUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CEG": {
+      "underlying_id": "CEG",
+      "name": "Constellation Energy Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CEGUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "VST": {
+      "underlying_id": "VST",
+      "name": "Vistra Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "VSTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "GEV": {
+      "underlying_id": "GEV",
+      "name": "GE Vernova Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GEVUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "OKLO": {
+      "underlying_id": "OKLO",
+      "name": "Oklo Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "OKLOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SMR": {
+      "underlying_id": "SMR",
+      "name": "NuScale Power Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SMRUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BE": {
+      "underlying_id": "BE",
+      "name": "Bloom Energy Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "FLNC": {
+      "underlying_id": "FLNC",
+      "name": "Fluence Energy, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "FLNCUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CAT": {
+      "underlying_id": "CAT",
+      "name": "Caterpillar Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CATUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MP": {
+      "underlying_id": "MP",
+      "name": "MP Materials Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MPUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "USAR": {
+      "underlying_id": "USAR",
+      "name": "USA Rare Earth, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "USARUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CRML": {
+      "underlying_id": "CRML",
+      "name": "Critical Metals Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CRMLUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "LLY": {
+      "underlying_id": "LLY",
+      "name": "Eli Lilly and Company",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "LLYUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NVO": {
+      "underlying_id": "NVO",
+      "name": "Novo Nordisk A/S (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NVOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "UNH": {
+      "underlying_id": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "UNHUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "JNJ": {
+      "underlying_id": "JNJ",
+      "name": "Johnson & Johnson",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "JNJUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MRK": {
+      "underlying_id": "MRK",
+      "name": "Merck & Co., Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MRKUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AMGN": {
+      "underlying_id": "AMGN",
+      "name": "Amgen Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AMGNUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "PFE": {
+      "underlying_id": "PFE",
+      "name": "Pfizer Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "PFEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MDT": {
+      "underlying_id": "MDT",
+      "name": "Medtronic plc",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MDTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MRNA": {
+      "underlying_id": "MRNA",
+      "name": "Moderna, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MRNAUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "VKTX": {
+      "underlying_id": "VKTX",
+      "name": "Viking Therapeutics, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "VKTXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "TWST": {
+      "underlying_id": "TWST",
+      "name": "Twist Bioscience Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TWSTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "HIMS": {
+      "underlying_id": "HIMS",
+      "name": "Hims & Hers Health, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "HIMSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "WMT": {
+      "underlying_id": "WMT",
+      "name": "Walmart Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "WMTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "COST": {
+      "underlying_id": "COST",
+      "name": "Costco Wholesale Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "COSTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "HD": {
+      "underlying_id": "HD",
+      "name": "The Home Depot, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "HDUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MCD": {
+      "underlying_id": "MCD",
+      "name": "McDonald's Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MCDUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "KO": {
+      "underlying_id": "KO",
+      "name": "The Coca-Cola Company",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "KOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "PEP": {
+      "underlying_id": "PEP",
+      "name": "PepsiCo, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "PEPUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "NKE": {
+      "underlying_id": "NKE",
+      "name": "NIKE, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NKEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "DIS": {
+      "underlying_id": "DIS",
+      "name": "The Walt Disney Company",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "DISUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SONY": {
+      "underlying_id": "SONY",
+      "name": "Sony Group Corporation (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SONYUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "TTWO": {
+      "underlying_id": "TTWO",
+      "name": "Take-Two Interactive Software, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TTWOUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "RBLX": {
+      "underlying_id": "RBLX",
+      "name": "Roblox Corporation",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "RBLXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "RDDT": {
+      "underlying_id": "RDDT",
+      "name": "Reddit, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "RDDTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "RUM": {
+      "underlying_id": "RUM",
+      "name": "Rumble Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "RUMUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "DJT": {
+      "underlying_id": "DJT",
+      "name": "Trump Media & Technology Group Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "DJTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "AMC": {
+      "underlying_id": "AMC",
+      "name": "AMC Entertainment Holdings, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "AMCUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "GME": {
+      "underlying_id": "GME",
+      "name": "GameStop Corp.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GMEUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "GPRO": {
+      "underlying_id": "GPRO",
+      "name": "GoPro, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "GPROUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "SHOP": {
+      "underlying_id": "SHOP",
+      "name": "Shopify Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SHOPUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "MELI": {
+      "underlying_id": "MELI",
+      "name": "MercadoLibre, Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MELIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "EBAY": {
+      "underlying_id": "EBAY",
+      "name": "eBay Inc.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "EBAYUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "CVNA": {
+      "underlying_id": "CVNA",
+      "name": "Carvana Co.",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "CVNAUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "BABA": {
+      "underlying_id": "BABA",
+      "name": "Alibaba Group Holding Limited (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BABAUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "PDD": {
+      "underlying_id": "PDD",
+      "name": "PDD Holdings Inc. (ADR)",
+      "type": "equity",
+      "market": "US",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "PDDUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "0700.HK": {
+      "underlying_id": "0700.HK",
+      "name": "Tencent Holdings Limited",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "TENCENTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "01810.HK": {
+      "underlying_id": "01810.HK",
+      "name": "Xiaomi Corporation",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "XIAOMIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "03690.HK": {
+      "underlying_id": "03690.HK",
+      "name": "Meituan",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MEITUANUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "01024.HK": {
+      "underlying_id": "01024.HK",
+      "name": "Kuaishou Technology",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "KUAISHOUUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "01211.HK": {
+      "underlying_id": "01211.HK",
+      "name": "BYD Company Limited",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "BYDUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "09992.HK": {
+      "underlying_id": "09992.HK",
+      "name": "Pop Mart International Group Ltd.",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "POPMARTUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "00100.HK": {
+      "underlying_id": "00100.HK",
+      "name": "MiniMax Group Inc.",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "MINIMAXUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "02513.HK": {
+      "underlying_id": "02513.HK",
+      "name": "Zhipu AI (Z.AI Co., Ltd.)",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "ZHIPUUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "00625.HK": {
+      "underlying_id": "00625.HK",
+      "name": "SHEIN Global Holdings Limited",
+      "type": "equity",
+      "market": "HK",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "SHEINUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "005380.KS": {
+      "underlying_id": "005380.KS",
+      "name": "Hyundai Motor Company",
+      "type": "equity",
+      "market": "KR",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "HYUNDAIUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "035420.KS": {
+      "underlying_id": "035420.KS",
+      "name": "NAVER Corporation",
+      "type": "equity",
+      "market": "KR",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "NAVERUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "066570.KS": {
+      "underlying_id": "066570.KS",
+      "name": "LG Electronics Inc.",
+      "type": "equity",
+      "market": "KR",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "LGELECTRONICSUSDT"
+      ],
+      "linked_etfs": []
+    },
+    "688836.SS": {
+      "underlying_id": "688836.SS",
+      "name": "Unitree Robotics (Yushu Technology)",
+      "type": "equity",
+      "market": "CN",
+      "in_bitunix_catalog": true,
+      "bitunix_tickers": [
+        "UNITREEUSDT"
+      ],
+      "linked_etfs": []
     }
   },
   "relations": [
@@ -2046,7 +5417,7 @@
     },
     {
       "underlying_id": "TSLA",
-      "underlying_bitunix_ticker": null,
+      "underlying_bitunix_ticker": "TSLAUSDT",
       "etf_ticker_bitunix": "TSLLUSDT",
       "relationship_type": "single_stock_leveraged",
       "leverage": 2.0,
@@ -2056,7 +5427,7 @@
     },
     {
       "underlying_id": "MSTR",
-      "underlying_bitunix_ticker": null,
+      "underlying_bitunix_ticker": "MSTRUSDT",
       "etf_ticker_bitunix": "MSTUUSDT",
       "relationship_type": "single_stock_leveraged",
       "leverage": 2.0,
